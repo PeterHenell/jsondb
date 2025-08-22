@@ -1,0 +1,9 @@
+# Core requirements for JSON database
+# No external dependencies needed for the core functionality
+# dataclasses is built into Python 3.7+
+# json is built into Python standard library
+# typing is built into Python 3.5+
+
+# Development dependencies (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0

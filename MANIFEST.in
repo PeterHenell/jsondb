@@ -1,0 +1,9 @@
+include README.md
+include LICENSE
+include requirements.txt
+include specification.txt
+recursive-include src *.py
+recursive-include tests *.py
+include example.py
+include datatypes_example.py
+include api_demo.py
